@@ -35,3 +35,6 @@ Thumbs.db
 .eslintcache
 .parcel-cache
 .cache/
+.env.docker
+.dockerignore
+docker-compose.override.yml
